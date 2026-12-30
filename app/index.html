@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-src 'self'; connect-src 'none'; img-src 'self' data:">
+<title>Zip Build</title><link rel=stylesheet href=style.css>
+<header><img src=zip.png width=38><strong>Zip Build</strong><button id=projects>Projects</button><button id=fresh>＋ New</button><i></i><button id=settings>Settings</button><button id=share>Export & publish</button><button class=blue id=save>Save</button></header>
+<main><aside><small>YOUR PROJECT</small><input id=titleField placeholder="Untitled project" maxlength=65>
+<p id=status>Start with one thing you want to make.</p>
+<section id=ideas><small>TRY AN IDEA</small><button>Tip calculator</button><button>Bakery website</button><button>Focus timer</button></section>
+<i></i><button id=fix>Fix a problem</button><textarea id=promptBox maxlength=5000 placeholder="Describe your idea or ask for a change…"></textarea>
+<div id=providerInfo></div><button class=blue id=build>Build with Zip　⌘ ↵</button></aside>
+<article><nav><b>Preview</b><button id=desktop class=active>Desktop</button><button id=phone>Phone</button><i></i><button id=versions>Versions</button><button id=source>Code</button></nav>
+<div id=canvas><center id=empty><img src=zip.png width=106><h1>What will you build?</h1>Pick an idea or describe your own.<br>Your working preview will appear here.<p><button id=demo>Try a sample without AI →</button></p></center><iframe hidden sandbox="allow-scripts" title="Project preview"></iframe></div>
+</article></main>
+<dialog id=panel><button id=closePanel>Close</button><h2 id=heading></h2><div id=body></div></dialog>
+<script src=ui.js></script>

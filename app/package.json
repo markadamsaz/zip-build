@@ -1,0 +1,1 @@
+{"name":"zip-build","productName":"Zip Build","version":"1.0.0","main":"main.js","license":"Apache-2.0","scripts":{"test":"node --test ../tests.cjs"},"build":{"appId":"com.markadamsaz.zipbuild","electronVersion":"45.5.0","mac":{"identity":null,"icon":"../art/hat/AppIcon.icns"},"directories":{"output":"../stage"}}}

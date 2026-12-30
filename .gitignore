@@ -1,0 +1,9 @@
+qa*/
+art/icon/
+stage/
+release/
+*.png
+!app/zip.png
+!art/hat/*.png
+check.mjs
+DEV-NOTES.md
